@@ -1,0 +1,17 @@
+{
+    "AdminPage" : {
+        "AddUser" : {
+            "user_role" : "Admin",
+            "user_status" : "Enabled",
+            "employee_name" : "Ravi M B",
+            "emp_username" : "Ravi2026",
+            "password" : "user@2026"
+            },
+
+    "JobTitle" : {
+        "job_title" : "Test Engineer",
+        "job_description" : "Test Engineer Job Description",
+        "job_specification" : "Test Engineer Job Specification"
+    }
+}
+}
