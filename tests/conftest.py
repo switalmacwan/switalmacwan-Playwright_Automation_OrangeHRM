@@ -5,7 +5,7 @@ import pytest
 @pytest.fixture(scope="class")
 def browser_context():
     with sync_playwright() as p:
-        browser: Browser = p.chromium.launch(headless=False)
+        browser: Browser = p.chromium.launch(headless=False, args=["--start-maximized"], slow_mo=50)
         context = browser.new_context()
         yield context
         context.close()

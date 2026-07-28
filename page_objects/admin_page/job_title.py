@@ -1,9 +1,10 @@
 
 import re
+from ..common.base_page import BasePage
 
-
-class JobTitle:
+class JobTitle(BasePage):
     def __init__(self, page):
+        super().__init__()
         self.page = page
     
     def navigate_to_job_title_page(self):
