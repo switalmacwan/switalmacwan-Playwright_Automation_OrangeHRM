@@ -7,20 +7,22 @@ on:
 
 jobs:
   test:
-
     runs-on: ubuntu-latest
 
     steps:
-
       - name: Checkout Code
         uses: actions/checkout@v4
 
+      - name: Show repository structure
+        run: |
+          pwd
+          ls -la
+          find . -name "requirements.txt"
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.10"
-
 
       - name: Install Dependencies
         run: |
@@ -28,13 +30,5 @@ jobs:
           pip install -r requirements.txt
           playwright install chromium
 
-
       - name: Run PyTest
-        run: |
-          pytest -v
-
-
-      - name: Generate HTML Report
-        if: always()
-        run: |
-          pytest --html=report.html
+        run: pytest -v
