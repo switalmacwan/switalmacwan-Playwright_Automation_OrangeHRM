@@ -1,39 +1,24 @@
-# Playwright + Pytest — OrangeHRM
+# Playwright Python Automation Framework - OrangeHRM
 
-Lightweight Playwright (Python) test framework for the OrangeHRM demo site. Uses pytest, Playwright sync API, and a Page Object Model (POM).
+## Overview
 
-Prerequisites
-- Python 3.8+, pip, git
+## Tech Stack
 
-Quick setup (Windows)
-1. python -m venv .venv
-2. .\.venv\Scripts\Activate.ps1
-3. pip install -r requirements.txt
-4. python -m playwright install
+## Framework Architecture
 
-Run tests
-- Full suite: pytest -q
-- Single test: pytest tests/test_orangehrm_website.py::TestOrangeHRMWebsite::test_login_to_hrm_website -q
-- HTML report: pytest --html=reports/report.html
+## Project Structure
 
-Structure
-- tests/ — test classes (conftest.py provides fixtures)
-- page_objects/ — POM classes (loging_page, admin_page, common)
-- utilities/ — helpers and pytest.ini
-- resource_data/ — test_input_data.json
-- logs/, reports/ — output
+## Test Coverage
 
-Notes
-- Base URL is set in tests/conftest.py (change to use env vars if needed).
-- Replace time.sleep with Playwright expects for reliability.
+## Installation
 
-CI (brief)
-- Use GitHub Actions: setup Python, install deps, run `python -m playwright install`, run pytest, upload reports.
+## Execution Commands
 
-Contributing
-- PRs welcome. Follow existing POM patterns and add tests under tests/.
+## Reporting
 
-Author: Swital Macwan
+## CI/CD Integration
+
+## Author
 
 This repository contains a Python-based Playwright automation framework for OrangeHRM. It uses pytest with Playwright's sync API, a Page Object Model (page_objects/), centralized test data (resource_data/), and logging configured via utilities/pytest.ini.
 
