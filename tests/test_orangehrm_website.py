@@ -3,10 +3,10 @@ import pytest
 import os
 import time
 
-from ..page_objects.loging_page.login_page import LoginPage
-from ..page_objects.admin_page.add_user import AddUser
-from ..page_objects.admin_page.job_title import JobTitle
-from ..utilities.util_tools import Utils
+from page_objects.loging_page.login_page import LoginPage
+from page_objects.admin_page.add_user import AddUser
+from page_objects.admin_page.job_title import JobTitle
+from utilities.util_tools import Utils
 from playwright.sync_api import Page, sync_playwright, expect
 
 
