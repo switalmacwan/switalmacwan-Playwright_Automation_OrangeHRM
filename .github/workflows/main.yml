@@ -32,3 +32,13 @@ jobs:
 
       - name: Run PyTest
         run: pytest -v
+      - name: Debug Repository
+        run: |
+          echo "Current directory:"
+          pwd
+
+          echo "Repository contents:"
+          ls -la
+
+          echo "Searching for requirements.txt..."
+          find . -name "requirements.txt"
